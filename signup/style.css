@@ -47,17 +47,16 @@ body {
 }
 
 #logoLink {
-    width: 9.25rem;
-    height: 2.5rem;
     display: block;
     cursor: pointer;
+    text-decoration: none;
 }
 
 #logo {
     color: rgb(229, 9, 20);
-    fill: rgb(229, 9, 20);
-    width: 100%;
-    height: 100%;
+    font-size: 30px;
+    font-weight: 700;
+    transform: scaleY(1.5);
 }
 
 #signIn {
@@ -364,14 +363,8 @@ body {
         width: 33.5rem;
     }
 
-    #logoLink {
-        width: 5.5625rem;
-        height: 1.5rem;
-    }
-
     #logo {
-        width: 5.5625rem;
-        height: 1.5rem;
+        font-size: 20px;
     }
 
     #footer {
@@ -398,11 +391,8 @@ body {
         justify-content: space-between;
     }
 
-    #logoLink,
     #logo {
-        width: 5rem;
-        height: 1.4rem;
-        max-width: 100%;
+       font-size: 18px;
     }
     #formDiv{
         padding: 0;

@@ -22,7 +22,7 @@ input.addEventListener("blur", function () {
 });
 
 signIn.addEventListener("click",function(){
-    window.location.href = "/netflix-ui-clone/login/";
+    window.location.href = "../login/";
 })
 
 input.addEventListener("input",function(){
@@ -67,7 +67,7 @@ signUp.addEventListener("click",function(dets){
 
         alert("Sign up successfull");
 
-        window.location.href = "/netflix-ui-clone/login/"
+        window.location.href = "../login/"
     }
 })
 
